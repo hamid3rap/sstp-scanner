@@ -1,8 +1,8 @@
 #!/data/data/com.termux/files/usr/bin/bash
 
 # Created by @vpn_proxy66
-chanel telegram 1 @vpn_proxy66
-chanel telegram 2 @shadowproxy66
+printf "${CYAN}chanel telegram 1 @vpn_proxy66${RESET}\n"
+printf "${CYAN}chanel telegram 2 @shadowproxy66${RESET}\n"
 
 SOURCE_URL="https://broad-violet-ad31.hamid2rap.workers.dev/"
 TIMEOUT=4
